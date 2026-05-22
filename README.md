@@ -1,2 +1,3 @@
-# Groq-chatbot
-Finance chatbot using Groq
+Groq-Chatbot
+
+A chatbot using Groq that will answer all your finance question.
